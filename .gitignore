@@ -1,0 +1,60 @@
+# AI Research Assistant
+
+## Environment
+.env
+
+## Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+*.so
+.venv/
+venv/
+env/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+*.log
+
+## Node / Frontend
+node_modules/
+dist/
+.npm
+.eslintcache
+*.tsbuildinfo
+
+## Database
+*.db
+*.sqlite
+*.sqlite3
+
+## Uploads & ChromaDB (runtime generated)
+uploads/
+chroma_db/
+
+## IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+## Docker
+.dockerignore
